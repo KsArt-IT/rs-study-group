@@ -52,7 +52,7 @@ Git — распределённая система контроля верси�
 - [ ] **M** GitHub Actions — workflow, триггеры, runners, secrets, кэш, артефакты → [GitHub-проверки](../b.tools/tools.github-checks.md).
 - [ ] **M** Защита веток — rulesets, required checks, CODEOWNERS, Dependabot, secret scanning ([GitHub-проверки](../b.tools/tools.github-checks.md)).
 - [ ] **M** GitHub CLI — `gh pr create`, `gh issue` ([GitHub](../b.tools/tools.github.md)).
-- [ ] **M** GitHub Projects — kanban-доски, планирование *(опц.)*.
+- [ ] **M** GitHub Projects — kanban-доски, планирование *(опц.)*; сам метод — [patterns.kanban](../c.patterns/patterns.kanban.md).
 - [ ] **M** GitHub Pages — деплой статики *(опц.)*.
 - [ ] **S** Advanced — `git bisect` (поиск коммита с багом), `git worktree` (несколько веток одновременно — удобно для AI-агентов), submodules, Git LFS, `.gitattributes`.
 - [ ] **S** GitHub API, webhooks, GitHub Apps *(опц.)*.

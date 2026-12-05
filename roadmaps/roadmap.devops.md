@@ -35,8 +35,8 @@ DevOps — культура и набор практик, объединяющи
 
 ### 4. Сети и протоколы
 
-- [ ] **J** Модели OSI и TCP/IP, IP-адресация, подсети (CIDR), порты, маршрутизация, шлюзы.
-- [ ] **J** Протоколы — HTTP(S), SSL/TLS, DNS, SSH (ключи, `~/.ssh/config`), FTP / SFTP.
+- [ ] **J** Модели OSI и TCP/IP, IP-адресация, подсети (CIDR), порты, маршрутизация, шлюзы ([net.models](../8.devops/net.models.md)).
+- [ ] **J** Протоколы — HTTP(S) ([net.http](../8.devops/net.http.md), [версии](../8.devops/net.http-versions.md)), SSL/TLS ([net.https-tls](../8.devops/net.https-tls.md)), DNS, SSH (ключи, `~/.ssh/config`), FTP / SFTP.
 - [ ] **M** Почта — SMTP, IMAP, POP3S; SPF, DKIM, DMARC (чтобы письма не попадали в спам) *(опц.)*.
 
 ### 5. Web-серверы и прокси

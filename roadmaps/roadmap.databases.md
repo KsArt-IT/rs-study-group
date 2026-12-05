@@ -59,7 +59,7 @@
 - [ ] **M** CTE (`WITH`), рекурсивные запросы.
 - [ ] **M** Оконные функции — `ROW_NUMBER`, `RANK`, `DENSE_RANK`, `LAG`, `LEAD`, `FIRST_VALUE`.
 - [ ] **M** `UPSERT` (`ON CONFLICT`), `RETURNING`, `JSONB`.
-- [ ] **M** Хранимые процедуры, функции, триггеры *(опц.)*.
+- [ ] **M** Хранимые процедуры, функции, триггеры *(опц.)* — MySQL: [db.mysql-procedures](../7.db.sql/db.mysql-procedures.md), [db.mysql-triggers-events](../7.db.sql/db.mysql-triggers-events.md).
 
 ### 7. ORM и доступ из кода
 

@@ -47,7 +47,8 @@ JavaScript — язык программирования веба: выполн�
 - [ ] **J** DOM — поиск элементов (`querySelector`), создание, изменение, удаление, атрибуты и классы — [js.dom](../2.js/js.dom.md).
 - [ ] **J** События — `addEventListener`, объект события, всплытие и погружение, делегирование, `preventDefault` — [js.events](../2.js/js.events.md).
 - [ ] **J** Формы — чтение значений, `FormData`, валидация.
-- [ ] **J** Хранилище — `localStorage`, `sessionStorage`, cookie; IndexedDB *(позже)* — [js.browser-api](../2.js/js.browser-api.md).
+- [ ] **J** Хранилище — `localStorage`, `sessionStorage`, cookie; IndexedDB *(позже)* — [js.browser-storage](../2.js/js.browser-storage.md), [IndexedDB](../2.js/js.browser-storage-indexeddb.md).
+- [ ] **J** SPA без фреймворка — History API (`pushState`, `popstate`), hash-роутинг, роутер, fallback на `index.html`, компоненты на классах — [js.spa](../2.js/js.spa.md), [js.spa-components](../2.js/js.spa-components.md).
 - [ ] **M** Observer API — `IntersectionObserver` (lazy load, бесконечная лента), `ResizeObserver`, `MutationObserver`.
 - [ ] **M** Drag and Drop *(опц.)*.
 
@@ -92,7 +93,7 @@ JavaScript — язык программирования веба: выполн�
 
 - Предыдущий: [CSS](roadmap.css.md) · Следующий: [Git и GitHub](roadmap.git.md) → [TypeScript](roadmap.typescript.md)
 - Все темы раздела и файлы: [JavaScript: все темы](../2.js/js.0-topics.md)
-- Вопросы к собеседованию: [основы и коллекции](../2.js/js.core-interview.md), [функции](../2.js/js.functions-interview.md), [асинхронность](../2.js/js.async-interview.md), [ООП](../2.js/js.oop-interview.md), [тестирование](../2.js/js.testing-interview.md)
+- Вопросы к собеседованию: [основы и коллекции](../2.js/js.core-interview.md), [функции](../2.js/js.functions-interview.md), [асинхронность](../2.js/js.async-interview.md), [ООП](../2.js/js.oop-interview.md), [хранилища](../2.js/js.browser-storage-interview.md), [SPA](../2.js/js.spa-interview.md), [тестирование](../2.js/js.testing-interview.md)
 - Связанные: [Node.js](roadmap.nodejs.md), [Паттерны](roadmap.patterns.md)
 - roadmap.sh: [JavaScript](https://roadmap.sh/javascript) · IT Booster: [JavaScript](https://itbooster.ru/roadmap/5/)
 - [learn.javascript.ru](https://learn.javascript.ru/), [MDN JavaScript](https://developer.mozilla.org/en-US/docs/Web/JavaScript)

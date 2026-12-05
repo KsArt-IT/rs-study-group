@@ -17,12 +17,14 @@
 ### 1. Как устроен веб
 
 - [ ] **J** Как работает интернет — сети, IP-адрес, пакеты, протоколы TCP/IP на уровне идеи.
-- [ ] **J** Доменное имя (domain name) и DNS — как имя превращается в IP-адрес; записи A, CNAME, MX.
+- [ ] **J** Доменное имя (domain name) и DNS — как имя превращается в IP-адрес; записи A, CNAME, MX ([net.models](../8.devops/net.models.md#dns)).
 - [ ] **J** Хостинг (hosting) — где «живёт» сайт: shared, VPS, облако, статический хостинг.
-- [ ] **J** HTTP — запрос и ответ, методы (`GET`, `POST`, `PUT`, `PATCH`, `DELETE`), коды статусов (2xx, 3xx, 4xx, 5xx), заголовки.
-- [ ] **J** HTTPS и TLS — зачем шифрование, что такое сертификат.
+- [ ] **J** HTTP — запрос и ответ, методы (`GET`, `POST`, `PUT`, `PATCH`, `DELETE`), коды статусов (2xx, 3xx, 4xx, 5xx), заголовки ([net.http](../8.devops/net.http.md)).
+- [ ] **J** HTTPS и TLS — зачем шифрование, что такое сертификат ([net.https-tls](../8.devops/net.https-tls.md)).
 - [ ] **J** Браузер — как работает: загрузка HTML, построение DOM и CSSOM, рендеринг, выполнение JS ([html.how-browsers-work](../1.html.css/html.how-browsers-work.md)).
-- [ ] **J** Что происходит при вводе URL — DNS → TCP/TLS → HTTP-запрос → ответ → рендеринг (классический вопрос на собеседовании).
+- [ ] **J** Что происходит при вводе URL — DNS → TCP/TLS → HTTP-запрос → ответ → рендеринг (классический вопрос на собеседовании) — [net.0-client-server](../8.devops/net.0-client-server.md).
+- [ ] **J** CORS и Same-Origin Policy — почему браузер блокирует запрос на другой origin ([net.cors](../8.devops/net.cors.md)).
+- [ ] **J** Версии HTTP — 1.1, 2, 3 (QUIC): чем отличаются ([net.http-versions](../8.devops/net.http-versions.md)).
 
 ### 2. Клиент-серверное взаимодействие
 

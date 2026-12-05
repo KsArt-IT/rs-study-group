@@ -108,7 +108,14 @@
 - [ ] **S** Context engineering — write / select / compress / isolate, субагенты, память агента; durable execution.
 - [ ] **S** Multi-agent, A2A, semantic cache, contextual retrieval *(кругозор)*.
 
-### 11. Собеседование
+### 11. Процессы разработки
+
+- [ ] **J** [Agile](../c.patterns/patterns.agile.md) — манифест: 4 ценности и 12 принципов, waterfall vs agile, итерации и инкременты, MVP.
+- [ ] **J** [Scrum](../c.patterns/patterns.scrum.md) — роли, события и таймбоксы, артефакты, Definition of Done, user stories, story points, planning poker, velocity.
+- [ ] **J** [Kanban](../c.patterns/patterns.kanban.md) — доска, WIP-лимиты, pull, lead / cycle time, Scrum vs Kanban, Scrumban.
+- [ ] **M** Lean и DevOps — потери, поток ценности, CALMS, метрики DORA *(кругозор)* — [patterns.agile](../c.patterns/patterns.agile.md#lean-бережливое-производство).
+
+### 12. Собеседование
 
 - [ ] **J** [Чистый код и ревью](../c.patterns/patterns.clean-code-interview.md) — имена, функции, комментарии, DRY / KISS / YAGNI, code smells, ревью; инструменты — [линтеры и хуки](../b.tools/tools.code-quality-interview.md).
 - [ ] **J** [Принципы](../c.patterns/patterns.principles-interview.md) — SOLID, GRASP, DRY / KISS / YAGNI, DI, рефакторинг, антипаттерны.
@@ -116,6 +123,7 @@
 - [ ] **M** [Frontend](../c.patterns/patterns.frontend-interview.md) — React-паттерны, состояние, FSD, MV\*.
 - [ ] **M** [Архитектура](../c.patterns/patterns.architecture-interview.md) — Clean, DDD, стили, распределённые паттерны, backend, доступ к данным.
 - [ ] **M** [AI](../c.patterns/patterns.ai-interview.md) — RAG, guardrails, evals, агенты, MCP.
+- [ ] **J** [Agile, Scrum, Kanban](../c.patterns/patterns.agile-interview.md) — роли, события, DoD, оценки, WIP, ситуационные вопросы.
 
 ### Чекпоинты
 
